@@ -1,0 +1,28 @@
+{
+  "name": "cairo-transport-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan a trip across Cairo by metro and bus, compare the options, and ride along on a 3D map.",
+  "homepage": "https://mohamedelagamawy.github.io/demos/transport/",
+  "scripts": {
+    "dev": "vite",
+    "test": "node test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.1",
+    "maplibre-gl": "^6.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
